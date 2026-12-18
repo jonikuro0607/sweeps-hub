@@ -40,3 +40,7 @@
 | 2026-12-13 | 久光製薬「フェイタスZプレミアム 効きめで選ぶキャンペーン」 | - | https://www.hisamitsu.info/feitas/campaign/ | 当選1人1回・複数応募可（応募完了 11:03／A・Cはどれでもいい、BはJTB5万円） |
 | 2026-12-13 | 一般社団法人 電池工業会「電池月間PRキャンペーンクイズ（2026年度）」 | - | https://baj.or.jp/public_relations/battery-quiz/index.php | 1人1回（複数は最終のみ有効／応募完了 11:05・クイズ: 電池） |
 | 2026-12-13 | 東京新聞「冬のプレゼントキャンペーン 2026-2027」 | - | https://www.tokyo-np.co.jp/koudoku/2026huyu | お一人様1回（応募完了 11:10・クイズ: 3,400円、A賞JTB3万円希望、メルマガ不要） |
+| 2026-12-18 | Nintendo Switch 2 他 / 中国生乳販売農業協同組合連合会 | 724210 | https://hosty-go-rakunou.jp/present_form.php | 応募完了（送信完了画面＋自動返信メール確認 17:31:41／満足度・感想は任意のため未記入） |
+| 2026-12-18 | JA松本ハイランド ナガイモ 約5kg / JA長野中央会 | 724114 | https://oishii.iijan.or.jp/present | 応募完了（クイズ: 3．味噌漬け／配信・JA情報: いいえ／受付GUID: d9b39e51-0574-47d3-81d4-9f7921da6c0e） |
+| 2026-12-18 | 伯方の塩 バスソルト「瀬戸内海の思い出 かんきつイエロー」 / 伯方塩業株式会社 | 724074 | https://docs.google.com/forms/d/e/1FAIpQLSc5LLer7kij0bUrv84_3KP5ngXLzWxOITkMAinhWREskHMOmA/viewform | 応募完了（クイズ: C．塩と卵白／年代40代・男性） |
+| 2026-12-18 | BLUEVERA バスタオル＆ウォッシュタオル / 今治タオル工業組合 | 724218 | https://www.imabaritowel.jp/wp/?page_id=5738 | 応募完了（自動返信メール2通受信 17:37:42／送信画面は接続切断のため表示されず、再送1回で2通＝重複の可能性あり） |
