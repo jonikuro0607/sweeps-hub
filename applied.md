@@ -44,3 +44,5 @@
 | 2026-12-18 | JA松本ハイランド ナガイモ 約5kg / JA長野中央会 | 724114 | https://oishii.iijan.or.jp/present | 応募完了（クイズ: 3．味噌漬け／配信・JA情報: いいえ／受付GUID: d9b39e51-0574-47d3-81d4-9f7921da6c0e） |
 | 2026-12-18 | 伯方の塩 バスソルト「瀬戸内海の思い出 かんきつイエロー」 / 伯方塩業株式会社 | 724074 | https://docs.google.com/forms/d/e/1FAIpQLSc5LLer7kij0bUrv84_3KP5ngXLzWxOITkMAinhWREskHMOmA/viewform | 応募完了（クイズ: C．塩と卵白／年代40代・男性） |
 | 2026-12-18 | BLUEVERA バスタオル＆ウォッシュタオル / 今治タオル工業組合 | 724218 | https://www.imabaritowel.jp/wp/?page_id=5738 | 応募完了（自動返信メール2通受信 17:37:42／送信画面は接続切断のため表示されず、再送1回で2通＝重複の可能性あり） |
+| 2026-12-22 | 能登・穴水ホテル 名称募集 / コスモバンク株式会社 | - | https://anamizu-hotel-project.com/entry.php | 1人1点（応募完了 02:19／応募名称「KAIYU SAUNA & RESORT NOTO（かいゆう さうな あんど りぞーと のと）」／応募完了メール受信・採用発表 2027-02-20） |
+| 2026-12-22 | 道の駅雨晴 おりんの鐘（りん鐘）愛称募集 / 道の駅雨晴おりんの鐘愛称募集実行委員会 | - | https://shinsei.pref.toyama.lg.jp/SksJuminWeb/EntryForm?id=eTquIA7n | 複数応募可（期間中何度でも・今回は1回）・応募完了 02:21／愛称「絶景の音鐘（ぜっけいのねがね）」／受付番号 112091784 |
